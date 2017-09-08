@@ -12,6 +12,7 @@ Adapted from the [Typescript project's coding guidelines](https://github.com/Mic
 
 ## `null` and `undefined`
 1. Use strict equality checks when handling null and undefined at all times.
+2. Avoid use of `null` whenever possible.
 
 ## Strings
 1. Use double quotes for strings.
