@@ -3,9 +3,9 @@ Adapted from the [Typescript project's coding guidelines](https://github.com/Mic
 ## Names
 1. Use PascalCase for type names and enum values.
 2. Use camelCase for function names, property names, and local variables.
-3. Do not use "_" as a prefix for private properties.
+3. Do not use "\_" as a prefix for private properties.
 4. Use whole words in names when possible.
-5. Avoid using "_" whenever possible.
+5. Avoid using "\_" whenever possible.
 
 ## Types
 1. Constructors with more than 3 parameters should use the `Partial<T>` pattern.

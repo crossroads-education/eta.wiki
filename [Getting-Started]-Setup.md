@@ -13,7 +13,6 @@
   + Make sure you have an SSH key set up for your Git client ([tutorial](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/))
 
 ## Developing & Testing with a Local Database
-
 - Create a database and a user for the Eta instance (e.g. using the command line tools, or a GUI tool like [pgAdmin](https://www.pgadmin.org/))
 - Adjust `config/db.json` to match the PostgreSQL credentials you created
 - Use `node server.js` to start the server
