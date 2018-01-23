@@ -14,7 +14,7 @@ Modules give you an easy method to organize your code in an MVC interface. One E
 
 See the following pages for directions on creating further content in the new module items:
 * [Models](https://github.com/crossroads-education/eta/wiki/%5BContent-Creation%5D-Models)
-* [Views]()
+* [Views](https://github.com/crossroads-education/eta/wiki/%5BContent-Creation%5D-Views)
 
 ## Setting up eta.json
 * **css**: list of CSS redirect mappings
