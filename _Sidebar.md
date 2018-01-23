@@ -3,5 +3,8 @@ Getting Started
 * [Setup](https://github.com/crossroads-education/eta/wiki/%5BGetting-Started%5D-Setup)
 * [Lifecycle Handlers](https://github.com/crossroads-education/eta/wiki/Lifecycle-Handlers)
 
+Content Creation
+* [Modules](https://github.com/crossroads-education/eta/wiki/%5BContent-Creation%5D-Modules)
+
 Contribution
 * [Coding Guidelines](https://github.com/crossroads-education/eta/wiki/%5BContributing%5D-Coding-Guidelines)
