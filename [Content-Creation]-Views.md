@@ -9,7 +9,7 @@ Views are written in Pug, a NodeJS templating engine. You simply write files wit
   * Using [Pug Inheritance features](https://pugjs.org/language/inheritance.html), any files extended from a shared one must have different block names (i.e. `block moduleName_body` instead of `block body`) to avoid overriding shared blocks
 * A page-specific controller must exist to access or manipulate data and create page permissions
 
-## Add View Metadata
+## Add view metadata
 You can attach various metadata to a view with a JSON file, formatted to include any of the following features:
 * CSS: Include CSS files for libraries or other external links without cluttering the view file itself
   * Format: Array of css references
