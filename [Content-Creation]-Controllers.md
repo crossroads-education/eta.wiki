@@ -1,7 +1,7 @@
 ## Controllers
 #### Creating a new Controller
-* Controller functions may utilize [Decorators](#Decorators) within eta core.
-* Controllers need to extend [`eta.IHttpController`](#IHttpController).
+* Controller functions may utilize [Decorators](#decorators) within eta core.
+* Controllers need to extend [`eta.IHttpController`](#iHttpController).
 * Create a new Controller by utilizing the controller decorator `@eta.mvc.controller()` to define a controller class and `@eta.mvc.route("/route to the new controller")`
 * Controllers should be defined within a `Controller` subdirectory within the module, utilizing subdirectories within `Controller` as necessary.
 * Controller classes should be named so as to identify for which object they provide functionality.
