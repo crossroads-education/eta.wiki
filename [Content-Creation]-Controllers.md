@@ -28,7 +28,6 @@ Decorators are functions built expressly with reusability in mind. The `eta api`
 * To use a decorater once created, import the file with the desired decorator, then above whichever method or class you would like to add the desired functionality to, type `@_decorator name_()` above the method you want to decorate, and the decorator will automatically run when the method is called.
 
 ### IHttpController
----
 * Express-based HTTP(S) controller.
 * Extends `IRequestHandler`.
 * Defines the HTTP(S) route, server, and any parameters needed to handle HTTP requests without having to define those items repeatedly. Required within controllers and modules to communicate with an _eta_ instance.
