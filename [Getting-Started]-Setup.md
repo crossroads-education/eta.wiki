@@ -15,6 +15,7 @@
   * [eta-db-shared](https://github.com/crossroads-education/eta-db-shared) for some useful models used in authentication
   * [eta-auth](https://github.com/crossroads-education/eta-auth) for user authentication options
   * [eta-web-shared](https://github.com/crossroads-education/eta-web-shared) to set automatic redirects, permissions, and css file links
+* Install required packages by running `npm i`
 * Set up config files by removing .sample from the existing config file names and adjusting details to match your system. To avoid errors, update at least the following now:
   * Set auth.json to the provider of your choice ([see eta supported options](https://github.com/crossroads-education/eta-auth/blob/master/README.md))
   * Set local timezone in server.json
