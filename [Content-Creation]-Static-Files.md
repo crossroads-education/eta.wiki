@@ -1,4 +1,6 @@
-The directory for static files will include a few folders, titled "css", "js", and optionally "img". These will contain whatever files you need to do all of the client side programming.
+The directory for static files can include a few folders - our convention is to name them `css`, `js`, and `img`. These will contain whatever files you need to do all of the client side programming.
+
+Client-side JS can be set up (skipping most of the steps below) by running `eta generate clientjs <module-name>` (in Eta CLI v1.2+ only).
 
 ## Setting up the static folder
 * If your views extend from the layout in eta-web-shared, any files in css and js will link to views with the same path
