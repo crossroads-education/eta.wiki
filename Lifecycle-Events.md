@@ -1,0 +1,11 @@
+- `app:start`
+- `auth:pre`
+- `auth`
+- `database:connect`
+- `load:controller`
+- `load:view-metadata`
+- `request`
+- `request:auth`
+- `request:pre-response`
+- `server:start`
+- `server:stop`
