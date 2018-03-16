@@ -1,7 +1,7 @@
 Getting Started
 * [Home](https://github.com/crossroads-education/eta/wiki)
 * [Setup](https://github.com/crossroads-education/eta/wiki/%5BGetting-Started%5D-Setup)
-* [Lifecycle Handlers](https://github.com/crossroads-education/eta/wiki/Lifecycle-Handlers)
+* [Lifecycle Events](https://github.com/crossroads-education/eta/wiki/Lifecycle-Events)
 
 Content Creation
 * [Modules](https://github.com/crossroads-education/eta/wiki/%5BContent-Creation%5D-Modules)
