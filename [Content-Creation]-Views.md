@@ -1,4 +1,4 @@
-Views are written in Pug, a NodeJS templating engine. You simply write files with .pug endings and Eta handles compiling and rendering. The [Pug Website](https://pugjs.org/language/tags.html) explains the differences from HTML in syntax and features.
+Views are written in Pug, a NodeJS templating engine. You simply write files with .pug endings and Eta handles compiling and rendering. The [Pug website](https://pugjs.org/language/tags.html) explains the differences from HTML in syntax and features.
 
 ## Creating new views
 * All files in the views directory must be contained in some subdirectory. Name the subdirectory "home" to access those files from the root URL without increasing the path. Example:
@@ -17,4 +17,5 @@ You can attach various metadata to a view with a JSON file, formatted to include
 * JSON: Reference other JSON files to avoid redudancy
   * Format: Array of JSON file paths
   * Example: `"include": ["<path-to-json-file>", "<another-path>"]`
+  * View metadata files are referenced by absolute path, without the `.json` ending: e.g., `"include": ["/foo/bar"]` will reference `/views/foo/bar.json`, no matter which module it's in.
   
