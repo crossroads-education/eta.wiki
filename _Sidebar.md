@@ -1,14 +1,13 @@
 Getting Started
-* [Home](https://github.com/crossroads-education/eta/wiki)
-* [Setup](https://github.com/crossroads-education/eta/wiki/%5BGetting-Started%5D-Setup)
+* [Setup](https://github.com/crossroads-education/eta/wiki/Setup)
 * [Lifecycle Events](https://github.com/crossroads-education/eta/wiki/Lifecycle-Events)
 
 Content Creation
-* [Modules](https://github.com/crossroads-education/eta/wiki/%5BContent-Creation%5D-Modules)
-* [Models](https://github.com/crossroads-education/eta/wiki/%5BContent-Creation%5D-Models)
-* [Controllers](https://github.com/crossroads-education/eta/wiki/%5BContent-Creation%5D-Controllers)
-* [Views](https://github.com/crossroads-education/eta/wiki/%5BContent-Creation%5D-Views)
-* [Static Files](https://github.com/crossroads-education/eta/wiki/%5BContent-Creation%5D-Static-Files)
+* [Modules](https://github.com/crossroads-education/eta/wiki/Modules)
+* [Models (Database)](https://github.com/crossroads-education/eta/wiki/Models)
+* [Controllers](https://github.com/crossroads-education/eta/wiki/Controllers)
+* [Views](https://github.com/crossroads-education/eta/wiki/Views)
+* [Static Files (Assets)](https://github.com/crossroads-education/eta/wiki/Static-Files)
 
 Contribution
-* [Coding Guidelines](https://github.com/crossroads-education/eta/wiki/%5BContributing%5D-Coding-Guidelines)
+* [Style Guide](https://github.com/crossroads-education/eta/wiki/Style-Guide)
