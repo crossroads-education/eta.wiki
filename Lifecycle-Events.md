@@ -7,5 +7,7 @@
 - `request`
 - `request:auth`
 - `request:pre-response`
+- `server:middleware:before`
+- `server:middleware:after`
 - `server:start`
 - `server:stop`
